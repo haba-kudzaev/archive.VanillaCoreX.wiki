@@ -1,0 +1,1 @@
+**CardLayout** — вид Layout в VanillaCoreX
